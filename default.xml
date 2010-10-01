@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote fetch="git://codeaurora.org/" name="caf" review="codeaurora.org"/>
-
   <default remote="caf" revision="master"/>
-
-  <project path="LINUX/opensource/rules" name="fsm/rules" />
-  <project path="LINUX/opensource/kernel" name="kernel/msm" revision="refs/heads/android-msm-2.6.32" />
-
+  <project path="LINUX/opensource/rules" name="quic/femto/fsm/rules" />
+  <project path="LINUX/opensource/kernel" name="quic/femto/kernel/msm" revision="android-msm-2.6.32" />
+  <project path="LINUX/opensource/librpc" name="quic/femto/platform/hardware/msm7k" revision="apple" />
+  <project name="quic/femto/le/mtd-utils" path="LINUX/opensource/mtd-utils" revision="apple" />
 </manifest>
