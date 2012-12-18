@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="git://codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="fsm-3.4-cs7"/>
+  <project groups="default" name="quic/femto/fsm/rules" path="LINUX/opensource/rules" revision="a932388fa0649c88bc8c6c6c1531de53c247769e"/>
+  <project groups="default" name="quic/femto/kernel/msm" path="LINUX/opensource/kernel" revision="de806e9678f1b05c596eaaea28b1d7651396f6be"/>
+  <project groups="default" name="quic/femto/le/mtd-utils" path="LINUX/opensource/mtd-utils" revision="7577fd7248c4044ca1d91e9037e0a2ea2b103e79"/>
+  <project groups="default" name="quic/femto/platform/hardware/msm7k" path="LINUX/opensource/librpc" revision="4a256d0ddb4071e13272814c965264a60bd41207"/>
+</manifest>
