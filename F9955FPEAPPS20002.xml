@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="git://codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="fsm3-3.10-9900-rel2.0"/>
+  <project name="quic/femto/device/qcom/common" path="LINUX/opensource/device/common" revision="48da25ea34557fd64a4f317adf8e9c46ccc54459"/>
+  <project name="quic/femto/fsm/rules" path="LINUX/opensource/rules" revision="1a73baae9e4ae0ed4c0efd856b44b01a58e18890"/>
+  <project name="quic/femto/kernel/lk" path="LINUX/opensource/lk" revision="4c4a3bf940879f21cf9cc0b4881c610f60a3fd81"/>
+  <project name="quic/femto/kernel/msm-3.10" path="LINUX/opensource/kernel" revision="f8fbd20d6f517899c3ff6fd2e5067c54f91db201"/>
+  <project name="quic/femto/le/mtd-utils" path="LINUX/opensource/mtd-utils" revision="7577fd7248c4044ca1d91e9037e0a2ea2b103e79"/>
+  <project name="quic/femto/platform/external/libselinux" path="LINUX/opensource/libselinux" revision="1e2cf2c4a2d15a9b1ca2d353b99fb6884413ffe1"/>
+  <project name="quic/femto/platform/external/qrngd" path="LINUX/opensource/qrngd" revision="6b04a774064928a1e9b36d6c5449e1623a2b59c4"/>
+  <project name="quic/femto/platform/hardware/msm7k" path="LINUX/opensource/librpc" revision="9de906aeca05d1d06feb310f1ee4afe18d10080f"/>
+  <project name="quic/femto/platform/system/core" path="LINUX/opensource/system/core" revision="5f5338509699671d87aebbcc3411b2524fcd0e88"/>
+  <project name="quic/femto/platform/system/extras" path="LINUX/opensource/system/extras" revision="34b72426f257eac06ae2dcd0cd7c4fa00fc04cf1"/>
+  <project name="quic/femto/platform/vendor/qcom-opensource/location" path="LINUX/opensource/location" revision="06cced9b305ba4f7dc9b782c3be3aa2235f4107e"/>
+</manifest>
