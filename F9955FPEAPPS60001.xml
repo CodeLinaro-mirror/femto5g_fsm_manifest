@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="git://codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="fsm3-rel6.0"/>
+  <project name="device/qcom/common" path="LINUX/opensource/device/common" revision="292fd5a3122363b14c665bf925df5d7b9facb978"/>
+  <project name="quic/femto/fsm/rules" path="LINUX/opensource/rules" revision="210f03f87e5eb9f017f3c369e28e45feb22e4bbe"/>
+  <project name="kernel/lk" path="LINUX/opensource/lk" revision="8b9726d77a4e811f544707903fee2e8d856b0725"/>
+  <project name="kernel/msm-3.10" path="LINUX/opensource/kernel" revision="3734b49d5085a659f6980e5154647027574066f6"/>
+  <project name="quic/le/le/mtd-utils" path="LINUX/opensource/mtd-utils" revision="7577fd7248c4044ca1d91e9037e0a2ea2b103e79"/>
+  <project name="platform/external/libselinux" path="LINUX/opensource/libselinux" revision="57e1e98404424b7e39496c65d12c12a801081e9d"/>
+  <project name="platform/external/qrngd" path="LINUX/opensource/qrngd" revision="6b04a774064928a1e9b36d6c5449e1623a2b59c4"/>
+  <project name="platform/system/core" path="LINUX/opensource/system/core" revision="4871b90464f6e266c1379df79092da68f7c0e6e2"/>
+  <project name="platform/system/extras" path="LINUX/opensource/system/extras" revision="833a5793fb48000a39a8d4dac8fe3e64d20e9a46"/>
+  <project name="platform/vendor/qcom-opensource/location" path="LINUX/opensource/location" revision="3c599543e2beeda13f9cead96efb876d38e81e5a"/>
+</manifest>
