@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="git://codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="fsm3-3.10-9900-rel4.0"/>
+  <project name="device/qcom/common" path="LINUX/opensource/device/common" revision="30cd7e2f809e9fb7b1fb7bbf5a516e780f14bfb5" upstream="fsm3-3.10-4.0"/>
+  <project name="quic/femto/fsm/rules" path="LINUX/opensource/rules" revision="f34bd6218f72f833338a0253befe6c303ddeacd0" upstream="fsm3-3.10-4.0"/>
+  <project name="kernel/lk" path="LINUX/opensource/lk" revision="b5d31239c6209274183d0f980d04c330bae7a6fc" upstream="fsm3-3.10-4.0"/>
+  <project name="kernel/msm-3.10" path="LINUX/opensource/kernel" revision="dabe1007c682619b8a38d72ccc5e946ec3c7ff76" upstream="fsm3-3.10-4.0"/>
+  <project name="quic/le/le/mtd-utils" path="LINUX/opensource/mtd-utils" revision="7577fd7248c4044ca1d91e9037e0a2ea2b103e79" upstream="fsm3-3.10-4.0"/>
+  <project name="platform/external/libselinux" path="LINUX/opensource/libselinux" revision="57e1e98404424b7e39496c65d12c12a801081e9d" upstream="fsm3-3.10-4.0"/>
+  <project name="platform/external/qrngd" path="LINUX/opensource/qrngd" revision="6b04a774064928a1e9b36d6c5449e1623a2b59c4" upstream="fsm3-3.10-4.0"/>
+  <project name="platform/hardware/msm7k" path="LINUX/opensource/librpc" revision="9de906aeca05d1d06feb310f1ee4afe18d10080f" upstream="fsm3-3.10-4.0"/>
+  <project name="platform/system/core" path="LINUX/opensource/system/core" revision="25f1d7465bb2be8cebe5502c823cb40e070999ae" upstream="fsm3-3.10-4.0"/>
+  <project name="platform/system/extras" path="LINUX/opensource/system/extras" revision="833a5793fb48000a39a8d4dac8fe3e64d20e9a46" upstream="fsm3-3.10-4.0"/>
+  <project name="platform/vendor/qcom-opensource/location" path="LINUX/opensource/location" revision="9f7a0853b0296e841980b8116ee3d9dab04b0c94" upstream="fsm3-3.10-4.0"/>
+</manifest>
