@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="git://codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="fsm4-9010-1.2.0"/>
+  <project name="device/qcom/common" path="LINUX/opensource/device/common" revision="241890c1d5be9f6d750bc039cc2f0e1e232c8dc3"/>
+  <project name="quic/femto/fsm/rules" path="LINUX/opensource/rules" revision="4fe4e379e078d122a932b703af689d6b204e7faf"/>
+  <project name="kernel/lk" path="LINUX/opensource/lk" revision="86e1e82a0e043780446d2ebf295a511f8c32925b"/>
+  <project name="kernel/msm-3.10" path="LINUX/opensource/kernel" revision="24cfa1a6ffce573f34303d61c7e402e084575575"/>
+  <project name="quic/le/le/mtd-utils" path="LINUX/opensource/mtd-utils" revision="7577fd7248c4044ca1d91e9037e0a2ea2b103e79"/>
+  <project name="quic/femto/oss/lklm/nss-clients" path="LINUX/opensource/qca/qca-nss-clients" revision="3a190b3e708d8408d55b6f8e7034ce3af996902f"/>
+  <project name="quic/femto/oss/lklm/nss-crypto" path="LINUX/opensource/qca/qca-nss-crypto" revision="a88b7ca223f2144a4753f345cdb8c8baa99c7203"/>
+  <project name="quic/femto/oss/lklm/nss-drv" path="LINUX/opensource/qca/qca-nss-drv" revision="2a9ca073e7554a648b995a9b592e6e34dedba062"/>
+  <project name="quic/femto/oss/lklm/nss-gmac" path="LINUX/opensource/qca/qca-nss-gmac" revision="0adb3e62553e9a34e658ba2ab53a80873539bd96"/>
+  <project name="platform/external/libselinux" path="LINUX/opensource/libselinux" revision="57e1e98404424b7e39496c65d12c12a801081e9d"/>
+  <project name="platform/external/qrngd" path="LINUX/opensource/qrngd" revision="1091a51c9da2668003176a6a811f17ec7f95f485"/>
+  <project name="platform/hardware/msm7k" path="LINUX/opensource/librpc" revision="9de906aeca05d1d06feb310f1ee4afe18d10080f"/>
+  <project name="platform/system/core" path="LINUX/opensource/system/core" revision="4871b90464f6e266c1379df79092da68f7c0e6e2"/>
+  <project name="platform/system/extras" path="LINUX/opensource/system/extras" revision="833a5793fb48000a39a8d4dac8fe3e64d20e9a46"/>
+  <project name="platform/vendor/qcom-opensource/location" path="LINUX/opensource/location" revision="3c599543e2beeda13f9cead96efb876d38e81e5a"/>
+</manifest>
