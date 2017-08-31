@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://source.codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="master"/>
+  <project name="device/qcom/common" path="LINUX/opensource/device/common" revision="9cc1a08e71b7a58bdf822efaa78b0394ccb7254e" upstream="APSS.FSM.3.0"/>
+  <project name="quic/femto/fsm/external/opensource/strongswan" path="LINUX/opensource/strongswan" revision="12f019f68e8d9e014d843608dad5aeafb3691f5a" upstream="fsm"/>
+  <project name="quic/femto/fsm/opensource/ws_dissectors" path="LINUX/opensource/ws_dissectors" revision="fbd782b8dbdabf9aa2543e5b17913a06dd624830" upstream="master"/>
+  <project name="quic/femto/fsm/qcom-opensource/qsecurefsm" path="LINUX/opensource/qsecurefsm" revision="b85ca13272d44c758a5223541b7cf7de75b56d44" upstream="master"/>
+  <project name="quic/femto/fsm/rules" path="LINUX/opensource/rules" revision="ee01f6ffdd82f4902673aa8a28d3975a894bc954" upstream="master"/>
+  <project name="kernel/lk" path="LINUX/opensource/lk" revision="409f23dcc19c0b4744d93e1eee3df11de6688e80" upstream="APSS.FSM.3.0"/>
+  <project name="kernel/msm-3.10" path="LINUX/opensource/kernel" revision="a7e7d613f5fa2f373ca72299a96efced47b4b2b0" upstream="APSS.FSM.3.0"/>
+  <project name="quic/femto/oss/lklm/nss-clients" path="LINUX/opensource/qca/qca-nss-clients" revision="9edef63760cad03f5e2ab693855e773d57d27793" upstream="release/remora_nss_c2"/>
+  <project name="quic/femto/oss/lklm/nss-crypto" path="LINUX/opensource/qca/qca-nss-crypto" revision="e5a81b0acdcb05d4749d65edd70fc703fe9f6e98" upstream="release/remora_nss_c2"/>
+  <project name="quic/femto/oss/lklm/nss-drv" path="LINUX/opensource/qca/qca-nss-drv" revision="cd9d65ba5dab21f368916791f37fe43b47c1d384" upstream="release/remora_nss_c2"/>
+  <project name="quic/femto/oss/lklm/nss-gmac" path="LINUX/opensource/qca/qca-nss-gmac" revision="9beb93e93ee7548c5e6379ffc8d796a4dbc5245d" upstream="release/remora_nss_c2"/>
+  <project name="platform/external/libselinux" path="LINUX/opensource/libselinux" revision="57e1e98404424b7e39496c65d12c12a801081e9d" upstream="APSS.FSM.3.0"/>
+  <project name="platform/external/qrngd" path="LINUX/opensource/qrngd" revision="1091a51c9da2668003176a6a811f17ec7f95f485" upstream="APSS.FSM.3.0"/>
+  <project name="platform/system/core" path="LINUX/opensource/system/core" revision="ee04d1950341d2089cd2dd6e862fd1a40133f966" upstream="APSS.FSM.3.0"/>
+  <project name="platform/system/extras" path="LINUX/opensource/system/extras" revision="833a5793fb48000a39a8d4dac8fe3e64d20e9a46" upstream="APSS.FSM.3.0"/>
+  <project name="platform/vendor/qcom-opensource/location" path="LINUX/opensource/location" revision="a4a34112e903a32dba972122cdd83ed699f20cb6" upstream="APSS.FSM.3.0"/>
+</manifest>
