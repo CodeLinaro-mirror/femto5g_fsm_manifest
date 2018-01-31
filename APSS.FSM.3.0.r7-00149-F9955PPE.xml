@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://source.codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="APSS.FSM.3.0.r7"/>
+  <project name="device/qcom/common" path="LINUX/opensource/device/common" revision="9cc1a08e71b7a58bdf822efaa78b0394ccb7254e" upstream="APSS.FSM.3.0.r7"/>
+  <project name="quic/femto/fsm/opensource/ws_dissectors" path="LINUX/opensource/ws_dissectors" revision="fbd782b8dbdabf9aa2543e5b17913a06dd624830" upstream="APSS.FSM.3.0.r7"/>
+  <project name="quic/femto/fsm/rules" path="LINUX/opensource/rules" revision="ee01f6ffdd82f4902673aa8a28d3975a894bc954" upstream="APSS.FSM.3.0.r7"/>
+  <project name="kernel/lk" path="LINUX/opensource/lk" revision="a49aba58be9d16e15934b6754afa690a57cd188f" upstream="APSS.FSM.3.0.r7"/>
+  <project name="kernel/msm-3.10" path="LINUX/opensource/kernel" revision="57556547ecbffb12697108481afae7ce18e7b4b6" upstream="APSS.FSM.3.0.r7"/>
+  <project name="platform/external/libselinux" path="LINUX/opensource/libselinux" revision="57e1e98404424b7e39496c65d12c12a801081e9d" upstream="APSS.FSM.3.0.r7"/>
+  <project name="platform/external/qrngd" path="LINUX/opensource/qrngd" revision="1091a51c9da2668003176a6a811f17ec7f95f485" upstream="APSS.FSM.3.0.r7"/>
+  <project name="platform/system/core" path="LINUX/opensource/system/core" revision="a74df3efec9e3b1738b3365af2ce46d1cb76cae9" upstream="APSS.FSM.3.0.r7"/>
+  <project name="platform/system/extras" path="LINUX/opensource/system/extras" revision="833a5793fb48000a39a8d4dac8fe3e64d20e9a46" upstream="APSS.FSM.3.0.r7"/>
+  <project name="platform/vendor/qcom-opensource/location" path="LINUX/opensource/location" revision="a4a34112e903a32dba972122cdd83ed699f20cb6" upstream="APSS.FSM.3.0.r7"/>
+</manifest>
