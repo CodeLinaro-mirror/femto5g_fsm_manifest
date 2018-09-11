@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://source.codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="master"/>
+  <project name="quic/femto/fsm/external/opensource/ptxdist" path="LINUX/opensource/ptxdist" revision="80b0c8918701598999fddd18b8a44aa005756a7d" upstream="fsm"/>
+  <project name="quic/femto/fsm/external/opensource/strongswan" path="LINUX/opensource/strongswan" revision="ad77145cca69807d505766fa50a51d72b6bad2b8" upstream="fsm"/>
+  <project name="quic/femto/fsm/opensource/ws_dissectors" path="LINUX/opensource/ws_dissectors" revision="fbd782b8dbdabf9aa2543e5b17913a06dd624830" upstream="master"/>
+  <project name="quic/femto/fsm/qcom-opensource/qsecurefsm" path="LINUX/opensource/qsecurefsm" revision="727289247c2f42c41d97002645e8b835f0ebee7f" upstream="master"/>
+  <project name="quic/femto/fsm/rules" path="LINUX/opensource/rules" revision="3de4f44d8eaeda3aa99a817e880af4ee09376edf" upstream="master"/>
+  <project name="kernel/lk" path="LINUX/opensource/lk" revision="1cb47704720373a682491417095c73e841253919" upstream="APSS.FSM.3.0"/>
+  <project name="kernel/msm-3.10" path="LINUX/opensource/kernel" revision="034948d273ec25cf441de88cbaed2f441f6ddf56" upstream="APSS.FSM.3.0"/>
+  <project name="quic/femto/oss/lklm/nss-clients" path="LINUX/opensource/qca/qca-nss-clients" revision="6682cc14ef5d67872b93208124213040e69d0924" upstream="release/remora_nss_c3"/>
+  <project name="quic/femto/oss/lklm/nss-crypto" path="LINUX/opensource/qca/qca-nss-crypto" revision="d5dd72fbe6bf451711e1c8b7257aeb6a03150cbc" upstream="release/remora_nss_c3"/>
+  <project name="quic/femto/oss/lklm/nss-drv" path="LINUX/opensource/qca/qca-nss-drv" revision="d3f21c8bb4643b27238defe5a93d5447609a96c4" upstream="release/remora_nss_c3"/>
+  <project name="quic/femto/oss/lklm/nss-gmac" path="LINUX/opensource/qca/qca-nss-gmac" revision="9beb93e93ee7548c5e6379ffc8d796a4dbc5245d" upstream="release/remora_nss_c3"/>
+  <project name="quic/femto/oss/lklm/qca-nss-ecm" path="LINUX/opensource/qca/qca-nss-ecm" revision="816c21688dd2386758a32c142df1c5f2f7780154" upstream="release/remora_nss_c3"/>
+  <project name="platform/external/qrngd" path="LINUX/opensource/qrngd" revision="1091a51c9da2668003176a6a811f17ec7f95f485" upstream="APSS.FSM.3.0"/>
+  <project name="platform/system/core" path="LINUX/opensource/system/core" revision="a74df3efec9e3b1738b3365af2ce46d1cb76cae9" upstream="APSS.FSM.3.0"/>
+  <project name="platform/vendor/qcom-opensource/location" path="LINUX/opensource/location" revision="a4a34112e903a32dba972122cdd83ed699f20cb6" upstream="APSS.FSM.3.0"/>
+</manifest>
