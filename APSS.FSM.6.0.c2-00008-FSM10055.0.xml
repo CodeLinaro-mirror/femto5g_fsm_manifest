@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote fetch="https://source.codeaurora.org" name="caf" review="codeaurora.org"/>
+  <remote fetch="https://source.codeaurora.org/" name="caf" review="codeaurora.org"/>
   <default remote="caf" revision="APSS.FSM.6.0.c2"/>
   <project name="quic/femto5G/fsm/external/qoriq-components/linux" path="LINUX/opensource/nxp-linux-external" revision="8f0e65a85a36268a4730225343f05887449e39f8" upstream="APSS.FSM.6.0.c2"/>
   <project name="quic/femto5G/fsm/opensource/ws_dissectors" path="LINUX/opensource/ws_dissectors" revision="311628b186e628489ef15ebdbe76cb45ae76fb80" upstream="APSS.FSM.6.0.c2"/>
