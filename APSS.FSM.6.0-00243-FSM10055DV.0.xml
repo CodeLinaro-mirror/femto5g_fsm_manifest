@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://source.codeaurora.org/" name="caf" review="codeaurora.org"/>
+  <default remote="caf" revision="APSS.FSM.6.0"/>
+  <project name="quic/femto5G/fsm/external/qoriq-components/linux" path="LINUX/opensource/nxp-linux-external" revision="db815a3db8ff303c0934108e3740ad3cbfff03c5" upstream="APSS.FSM.6.0"/>
+  <project name="quic/femto5G/fsm/external/qoriq-components/linux_4.14.122" path="LINUX/opensource/nxp-linux_4.14.122-external" revision="c3464a1eabe74f2ad78152039a09287b6d10a804" upstream="APSS.FSM.6.0"/>
+  <project name="quic/femto5G/fsm/external/qoriq-components/linux_4.14.122-rt" path="LINUX/opensource/nxp-linux_4.14.122-rt-external" revision="a3e90cb84170a065fb29583debead106f2d0c015" upstream="APSS.FSM.6.0"/>
+  <project name="quic/femto5G/fsm/external/qoriq-components/linux_4.19.68" path="LINUX/opensource/nxp-linux_4.19.68-external" revision="105c026618300db6799e266d93996d6fbbd0bba6" upstream="APSS.FSM.6.0"/>
+  <project name="quic/femto5G/fsm/opensource/ws_dissectors" path="LINUX/opensource/ws_dissectors" revision="bdc4ec29e8c67d48ea3913e31956f5247c0248ac" upstream="APSS.FSM.6.0"/>
+</manifest>
