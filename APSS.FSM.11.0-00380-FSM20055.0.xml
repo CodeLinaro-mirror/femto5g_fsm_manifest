@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://git.codelinaro.org" name="clo" review="codelinaro.org"/>
+  <default remote="clo" revision="APSS.FSM.11.0"/>
+  <project name="clo/femto5G/fsm/external/qoriq-components/linux_5.10-rt" path="LINUX/opensource/nxp-linux_5.10-rt-external" revision="23ab27103db41163a0da4288163dcadb90384702" upstream="APSS.FSM.11.0"/>
+  <project name="clo/femto5G/fsm/external/qoriq-components/linux_5.15-rt" path="LINUX/opensource/nxp-linux_5.15-rt-external" revision="24ae843014c43a3b5518a70ae2ed8c5090fe87e6" upstream="APSS.FSM.11.0"/>
+  <project name="clo/femto5G/fsm/opensource/ws_dissectors" path="LINUX/opensource/ws_dissectors" revision="e5fad09b23753cfd5dad5fac9faa405603615330" upstream="APSS.FSM.11.0"/>
+</manifest>
