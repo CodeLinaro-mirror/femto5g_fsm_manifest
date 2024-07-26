@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="clo" fetch="https://git.codelinaro.org" review="codelinaro.org"/>
+  <default remote="clo" revision="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/fsm/opensource/ws_dissectors" path="qsdk/qca/src/sc-fsm/ws_dissectors" revision="4e7756473c0b44e0649198402ff705374b47936a" upstream="APSS.FSM.9.6"/>
+  <project name="clo/femto5G/oss/boot/bootdrv" path="qsdk/qca/src/qca-romboot" revision="d4657811a97c9ba89254c40c2f7676ff8023f29c" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/boot/lk-af" path="qsdk/qca/src/lk-af" revision="fa3107a62524797bb79872f30d17a006394e2d80" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/boot/u-boot-2016" path="qsdk/qca/src/u-boot-2016" revision="d94f0f39313b3f7ec3f58dc595aceed37790e078" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/kernel/linux-ipq-5.4-rt" path="qsdk/qca/src/linux-5.4-rt" revision="d43df2ba8c6434db24c3d3fd16b7cbc41fe154e0" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/nss-cfi" path="qsdk/qca/src/qca-nss-cfi" revision="5cd07ce299ee3ce62dbe4f6783ad36361e57583b" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/nss-clients" path="qsdk/qca/src/qca-nss-clients" revision="ec3b827763a0461a2dcbeaa0c738c7ea98c5a30d" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/nss-crypto" path="qsdk/qca/src/qca-nss-crypto" revision="3c5a574ce99d7f0b9f892002020f1bf9bfc57a81" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/nss-dp" path="qsdk/qca/src/qca-nss-dp" revision="1a68f1bf88eb43726da6ba8a8b567ef592c571b3" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/nss-drv" path="qsdk/qca/src/qca-nss-drv" revision="fe0bc6b077b842d13a06053271115bb9b3dcc505" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/nss-eip" path="qsdk/qca/src/qca-nss-eip" revision="526909e772cca438580dbf9e125425302b5e9189" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/nss-macsec" path="qsdk/qca/src/qca-nss-macsec" revision="c214cf14cc8e205678c064c23c76360c3cc5c5f1" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/nss-nsm" path="qsdk/qca/src/qca-nss-nsm" revision="28e96cfe12a5b9f68d6a7611d8996f3f566acdb1" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/nss-ppe" path="qsdk/qca/src/qca-nss-ppe" revision="1a63017caa93966fff79a2558beacb7a19ca154f" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/nss-speedtest" path="qsdk/qca/src/nss-speedtest" revision="7924a20b1f0a3f3486728d04fa6bcbe9ebe5ea46" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/qca-edma" path="qsdk/qca/src/qca-edma" revision="7e47c81b5b1678e921b7f52ddde96ec08ef5edad" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/qca-nss-ecm" path="qsdk/qca/src/qca-nss-ecm" revision="7b0f441ab6a64dcb2724f3e30a7539a454ef0a78" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/qca-ovsmgr" path="qsdk/qca/src/qca-ovsmgr" revision="42d83c9f595d9c2c3e56219a382cc0d55899b024" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/qca-psdk" path="qsdk/qca/src/qca-psdk" revision="402973acc8a17d9b685ed3c3490b7d6289f4798f" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/qca-rfs" path="qsdk/qca/src/qca-rfs" revision="75197c386f477c7b3a6f02489d9903a9409fd5cc" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/qca-ssdk" path="qsdk/qca/src/qca-ssdk" revision="1428d0dc9fc434073ed423e2dc0670805fd7c7fa" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/lklm/shortcut-fe" path="qsdk/qca/src/qca-nss-sfe" revision="3c4b5f5320700db91fad890e4e248b40b084d1e7" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/nss-userspace" path="qsdk/qca/src/nss-userspace-oss" revision="3919a3657e8d202d21c42cb38afdd5129bab0060" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/nss/ubi32-nssmconf" path="tools/ubi32-nssmconf" revision="8f1446150dbfaa687a6a1dd8bbdc87d2a61a82d0" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/qca-lacpd" path="qsdk/qca/src/qca-lacpd" revision="0604653c355c253d9f7602eadf63f5b6cef86529" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/releases/configs/qsdk" path="qsdk/qca/configs/qsdk" revision="a3f39b2cb4df44ca19046a652f6f2b4475fc3153" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/ssdk-shell" path="qsdk/qca/src/qca-ssdk-shell" revision="32705902f75a5932c19b853d457ceebe5b215e23" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/system/feeds/networking" path="qsdk/qca/feeds/networking" revision="289b98316df1ba9454c8467c7d0183790c8ebb65" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/system/feeds/nss-host" path="qsdk/qca/feeds/nss-host" revision="9f31efd64fcc17cb781352c9b274941d24a08b01" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/system/feeds/packages" path="qsdk/qca/feeds/packages" revision="f1b0786374b5b742b73b993a6b4305d3f2fa406f" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/system/feeds/platform/bootloader" path="qsdk/qca/feeds/bootloader" revision="2a8c597593ad4406e0198e6b3e0245d2b8b155a1" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/system/feeds/platform/utils" path="qsdk/qca/feeds/platform_utils" revision="c2d2ade5998911710a29f3fb3082ae6dc3bfba27" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/system/feeds/routing" path="qsdk/qca/feeds/routing" revision="affd4279a8c4f5d36312a578d1d05a957c9b3fa0" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/system/feeds/ssdk" path="qsdk/qca/feeds/ssdk" revision="f571a216868152ccc92c08f530b73601828d9258" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/system/openwrt" path="qsdk" revision="d36c824295ffdd12c2652f3d34b98e0dc7222cde" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/system/openwrt-patches" path="qsdk/qsdk-package" revision="6ea859b528f0a130a2fd2f1cf84503daf44d4435" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/system/tools" path="qsdk/qca/src/qca-ramparser" revision="691e2daaaad8e24a16bda5587e023ed437de6fc7" upstream="APSS.FSM.9.0"/>
+  <project name="clo/femto5G/oss/upstream-boardfile" path="qsdk/qca/src/upstream-boardfile" revision="3e56c0eeb9fafa3fb758bc22065235b35f21c110" upstream="APSS.FSM.9.0"/>
+</manifest>
